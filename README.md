@@ -5,3 +5,4 @@ tasks:
 1: Inserts a node as the left-child of another node
 2: inserts a node as the right-child of another node
 3: deletes an entire binary tree
+4: check if a node is a leaf
