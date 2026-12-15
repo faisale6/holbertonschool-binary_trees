@@ -18,5 +18,5 @@ tasks:
 14: measures the balance factor of a binary tree
 15: checks if a binary tree is full
 16: checks if a binary tree is perfect
-17:
-18:
+17: finds the sibling of a node
+18: finds the uncle of a node
