@@ -14,3 +14,9 @@ tasks:
 10: measures the depth of a node in a binary tree
 11: measures the size of a binary tree
 12: counts the leaves in a binary tree
+13: counts the nodes with at least 1 child in a binary tree
+14:
+15:
+16:
+17:
+18:
