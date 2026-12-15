@@ -17,6 +17,6 @@ tasks:
 13: counts the nodes with at least 1 child in a binary tree
 14: measures the balance factor of a binary tree
 15: checks if a binary tree is full
-16:
+16: checks if a binary tree is perfect
 17:
 18:
