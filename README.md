@@ -6,3 +6,4 @@ tasks:
 2: inserts a node as the right-child of another node
 3: deletes an entire binary tree
 4: check if a node is a leaf
+5: checks if a given node is a root
