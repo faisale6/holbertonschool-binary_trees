@@ -15,7 +15,7 @@ tasks:
 11: measures the size of a binary tree
 12: counts the leaves in a binary tree
 13: counts the nodes with at least 1 child in a binary tree
-14:
+14: measures the balance factor of a binary tree
 15:
 16:
 17:
