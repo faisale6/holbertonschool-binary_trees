@@ -7,3 +7,4 @@ tasks:
 3: deletes an entire binary tree
 4: check if a node is a leaf
 5: checks if a given node is a root
+6: goes through a binary tree using pre-order traversal
